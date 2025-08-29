@@ -1,0 +1,22 @@
+{
+"Ganho de Malha Aberta (V/V)": 123973.8237837188,
+"Ganha de Malha Fechada (V/V)": 9.999059112859165,
+"Largura de Banda de Malha Aberta (Hz)": 1883.2842244292951,
+"Largura de Banda de Malha Fechada (Hz)": 11096145.580253763,
+"Ganho de Modo Comum de Malha Aberta": -1.690171432987087,
+"Ganho de Modo Comum de Malha Fechada": -0.00013633199583378553,
+"CMRR (V/V)": -73349.85159737106,
+"Tensão de Offset (V)": 0.0328175,
+"Slew Rate (V/us)": 11.673861103296877,
+"Distorção Harmônica em 1kHz (%)": 0.000693,
+"Distorção Harmônica em 20kHz (%)": 0.000103,
+"Resistência de Entrada de Malha Aberta (Ohm)": 704.7669977909078,
+"Resistência de Entrada de Malha Fechada (Ohm)": 7943289.195343188,
+"PSRR da Fonte Positiva (db)": 83.3276362015082,
+"PSRR da Fonte Negativa (db)": 68.62769944779936,
+"Resistência de Saída de Malha Aberta (Ohm)": 2.8061914245350774,
+"Resistência de Saída de Malha Fechada (Ohm)": 0.00024897886213882595,
+"Tensão de Saturação Positiva (V)": 10.108182907104492,
+"Tensão de Saturação Negativa (V)": -12.872556686401367,
+"Quantidade de Realimentação": 11270.801868193927
+}

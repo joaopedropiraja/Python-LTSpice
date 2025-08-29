@@ -1,0 +1,57 @@
+Circuit: * D:\UFMG\7 semestre\lab elt 2\vscode\LTSpice Files\Proteção de sobre-corrente\Topologia Final - Banda Passante - Proteção de sobre-corrente.asc
+
+WARNING: Node P006 is floating.
+WARNING: Node P007 is floating.
+
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+vernier = 0.5
+vernier = 0.25
+Gmin = 4.89078e-005
+vernier = 0.125
+vernier = 0.166667
+Gmin = 3.78418e-005
+vernier = 0.222222
+vernier = 0.296296
+Gmin = 2.18554e-005
+vernier = 0.395061
+Gmin = 9.33239e-006
+vernier = 0.526748
+vernier = 0.702331
+Gmin = 2.32607e-006
+vernier = 0.936441
+vernier = 1
+Gmin = 3.0491e-007
+Gmin = 3.27395e-008
+Gmin = 3.51537e-009
+Gmin = 3.7746e-010
+Gmin = 4.05295e-011
+Gmin = 4.35182e-012
+Gmin = 4.67273e-013
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+
+Date: Wed Nov 01 02:19:18 2023
+Total elapsed time: 3.058 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 102387
+traniter = 101326
+tranpoints = 50391
+accept = 50250
+rejected = 141
+matrix size = 89
+fillins = 101
+solver = Normal
+Matrix Compiler1: 12.95 KB object code size  1.7/1.0/[0.5]
+Matrix Compiler2: 9.86 KB object code size  1.0/1.1/[0.4]
+
